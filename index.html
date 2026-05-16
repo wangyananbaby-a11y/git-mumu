@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo 应用</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="todo-card">
+      <header class="app-header">
+        <p class="eyebrow">Daily Tasks</p>
+        <h1>Todo 应用</h1>
+        <p class="subtitle">记录今天要做的事，完成后轻轻勾掉。</p>
+      </header>
+
+      <form class="todo-form" id="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="输入一个新任务..."
+          autocomplete="off"
+          aria-label="新任务"
+        >
+        <button type="submit">添加</button>
+      </form>
+
+      <div class="toolbar">
+        <span id="todo-count">0 个任务</span>
+        <button class="link-button" id="clear-completed" type="button">清除已完成</button>
+      </div>
+
+      <ul class="todo-list" id="todo-list" aria-live="polite"></ul>
+
+      <p class="empty-state" id="empty-state">现在没有任务，添加一个开始吧。</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
